@@ -1,4 +1,4 @@
-import {Usuario} from "../Centro/Entidades/usuario";
+import {Usuario} from "../../Centro/Entidades/usuario";
 class CriarUsuario{
     constructor(RepositorioUsuario){
         this.RepositorioUsuario = RepositorioUsuario;

@@ -1,4 +1,4 @@
-class UsuarioConroller {
+class UsuarioController {
       constructor(criarUsuarioCasoDeUso){
             this.criarUsuario = criarUsuarioCasoDeUso;
         }
@@ -11,4 +11,4 @@ class UsuarioConroller {
             }
         }
 }
-module.exports = UsuarioConroller;
+module.exports = UsuarioController;
