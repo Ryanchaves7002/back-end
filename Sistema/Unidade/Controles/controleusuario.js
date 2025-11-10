@@ -1,10 +1,10 @@
 import { RepositorioMemoriaUsuario } from '../../Contratos/contrato.repositorioUsuario';
-import { CriarUsuario } from '../../Aplicativo/Servicos/Usuario/servico.criarUsuario';
+import { CriarUsuario } from '../Aplicativo/Servicos/Usuario/servico.criarUsuario';
 
 
 class ControleUsuario {
     constructor() {
-        this.criarUsuario = CriarUsuario(RepositorioMemoriaUsuario);
+        this.criarUsuario = new CriarUsuario(RepositorioMemoriaUsuario);
     }
     async criar(req) {
         try {
