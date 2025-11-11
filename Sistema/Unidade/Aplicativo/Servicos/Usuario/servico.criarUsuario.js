@@ -1,4 +1,5 @@
 import {Usuario} from "../../../Centro/Entidades/entidade.usuario";
+
 class CriarUsuario{
     constructor(RepositorioUsuario){
         this.RepositorioUsuario = RepositorioUsuario;

@@ -1,4 +1,4 @@
-import { RepositorioMemoriaUsuario } from '../../Contratos/contrato.repositorioUsuario';
+import { RepositorioMemoriaUsuario } from '../Contratos/contrato.repositorioUsuario';
 import { CriarUsuario } from '../Aplicativo/Servicos/Usuario/servico.criarUsuario';
 
 
