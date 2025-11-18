@@ -4,8 +4,7 @@ import{DeletarLivro} from"../Aplicativo/Servicos/Livro/servico.deletarLivro";
 import{AtualizarLivro} from"../Aplicativo/Servicos/Livro/servico.atualizarLivro";
 import{AlterarLivro} from"../Aplicativo/Servicos/Livro/servico.alterarLivro";       
 
-class ControleLivro{
-    constructor(){
+class ControleLivro{    constructor(){
         this.repositorio = new RepositorioMemoriaLivro();
         this.criarLivro = new CriarLivro(this.repositorio);
         this.deletarLivro = new DeletarLivro(this.repositorio);
